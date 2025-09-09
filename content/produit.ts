@@ -1,0 +1,4 @@
+const Produit = [{"category_id":1,"name":"T-shirts","image_url":"https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80"},{"category_id":7,"name":"Sweatpants","image_url":"https://res.cloudinary.com/daeickn92/image/upload/v1755297298/izcuc19csdbgvs54oeqy.jpg"},{"category_id":9,"name":"Shoes","image_url":"https://res.cloudinary.com/daeickn92/image/upload/v1755993661/ujim4vpeme53zeeefl6x.png"},{"category_id":10,"name":"Watches","image_url":"https://res.cloudinary.com/daeickn92/image/upload/v1755996439/ow1q0yyyjqmwgzl5wc8b.png"},{"category_id":11,"name":"Phones ","image_url":"https://res.cloudinary.com/daeickn92/image/upload/v1755996904/gmlmh63cjtjmsxch1hp7.png"},{"category_id":12,"name":"Laptop","image_url":"https://res.cloudinary.com/daeickn92/image/upload/v1757186801/sxhntvospdfsoohkdatc.jpg"}]
+
+
+export default Produit;
